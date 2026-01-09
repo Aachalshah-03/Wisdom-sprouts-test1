@@ -1,0 +1,40 @@
+<!-- Question 3: Create a Modal Popup
+Objective: Design a modal popup that can be opened and closed using HTML, CSS, and a bit of JavaScript.
+Requirements:
+The page should have a button that opens the modal.
+The modal should contain a header, some content, and a close button.
+The modal should be centered on the page when opened and overlay the rest of the content.
+  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modal Popup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Open Modal Button -->
+    <button class="open-btn" onclick="openModal()">Thought of the day</button>
+
+    <!-- Modal Overlay -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Modal Header</h2>
+                <span class="close-btn" onclick="closeModal()">&times;</span>
+            </div>
+
+            <div class="modal-body">
+                <p>
+                    Learn from yesterday, live for today, hope for tomorrow.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
